@@ -7,13 +7,9 @@ export const ALTUDE_API_KEY =
 export const SOLANA_RPC_URL =
   process.env.NEXT_PUBLIC_SOLANA_RPC_URL || 'https://api.devnet.solana.com';
 
-export const USDC_MINT =
-  process.env.NEXT_PUBLIC_USDC_MINT ||
-  'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v';
+export const USDC_MINT = process.env.NEXT_PUBLIC_USDC_MINT || '';
 
-export const KIN_MINT =
-  process.env.NEXT_PUBLIC_KIN_MINT ||
-  'kinXdEcpDQeHPEuQnqmUgtYykqKTVZek2pqhdMkdndc';
+export const KIN_MINT = process.env.NEXT_PUBLIC_KIN_MINT || '';
 
 export const TOKEN_CONFIG = {
   SOL:  { mint: '',        decimals: 9, symbol: 'SOL',  name: 'Solana'   },
