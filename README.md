@@ -45,14 +45,6 @@ npm run dev
 
 > **Security note**: `NEXT_PUBLIC_` variables are exposed in the browser bundle. For production, move API calls to Next.js API routes and keep the key server-side only.
 
-## Deploying to Vercel
-
-```bash
-npx vercel
-```
-
-Add the environment variables in the Vercel dashboard under Project → Settings → Environment Variables.
-
 ## How Altude endpoints are used
 
 | Endpoint | Used for |
